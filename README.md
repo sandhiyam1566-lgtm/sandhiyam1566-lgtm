@@ -6,7 +6,7 @@ I work on EMIR (electromigration and IR drop) analysis and am building my skills
 
 🔭 What I'm doing now
 Running EMIR analysis with Cadence Voltus and reporting power-grid issues
-Training at Maven Silicon: Verilog and a Router 1x3 design, with physical design next
+Training at Maven Silicon, with physical design next
 Learning the backend flow: floorplanning, power planning, placement, CTS, routing and signoff
 
 📫 Reach me
