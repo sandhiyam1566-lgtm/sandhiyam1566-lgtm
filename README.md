@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Sandhiya M 👋
 
-<!--
-**sandhiyam1566-lgtm/sandhiyam1566-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Physical Design Intern @ Zilika Technologies, Bangalore
 
-Here are some ideas to get you started:
+I work on EMIR (electromigration and IR drop) analysis and am building my skills across the RTL-to-GDSII flow. My goal is to become a physical design engineer working on high-performance chips.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 What I'm doing now
+Running EMIR analysis with Cadence Voltus and reporting power-grid issues
+Training at Maven Silicon: Verilog and a Router 1x3 design, with physical design next
+Learning the backend flow: floorplanning, power planning, placement, CTS, routing and signoff
+
+📫 Reach me
+LinkedIn:linkedin.com/in/sandhiya-manikandan1566
+Email: sandhiyam1566@gmail.com
